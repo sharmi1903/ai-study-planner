@@ -1,0 +1,13 @@
+import Navbar from '../components/Navbar'
+import Footer from '../components/Footer'
+import Card from '../components/Card'
+
+function About() {
+  return <><Navbar /><main className="container-wide min-h-[65vh] py-16 md:py-24">
+    <div className="max-w-3xl"><p className="eyebrow">About the project</p><h1 className="section-title mt-4 text-5xl md:text-6xl">A more intentional way to <span className="text-[#DFB47A]">learn.</span></h1><p className="mt-6 text-lg leading-8 text-[#A39B90]">AI Study Planner is a student-focused planning concept designed to make exam preparation more organized, manageable and motivating.</p></div>
+    <div className="mt-14 grid gap-5 md:grid-cols-2"><div className="surface p-7"><p className="eyebrow">The problem</p><h2 className="mt-3 text-2xl">Too much to study. No clear plan.</h2><p className="mt-4 text-sm leading-7 text-[#8C857B]">Students often manage multiple subjects, deadlines and daily commitments. Without a clear schedule, it can be difficult to decide what to study, stay consistent and understand progress.</p></div><div className="surface p-7"><p className="eyebrow">Our objective</p><h2 className="mt-3 text-2xl">Turn goals into manageable steps.</h2><p className="mt-4 text-sm leading-7 text-[#8C857B]">The project aims to bring study planning, task tracking and progress visibility into one simple workspace, with AI assistance planned to support personalized scheduling.</p></div></div>
+    <div className="mt-16"><p className="eyebrow">Core capabilities</p><h2 className="section-title mt-3">Designed around student needs.</h2><div className="mt-8 grid gap-5 md:grid-cols-3"><Card icon="▤" title="Subject organization" description="Keep subjects, exam dates and learning goals together." /><Card icon="✦" title="AI-assisted planning" description="Plan to use an AI API to suggest a personalized study timetable." /><Card icon="◔" title="Progress tracking" description="Review daily tasks and monitor learning progress." /></div></div>
+    <div className="surface mt-14 p-7 md:p-9"><p className="eyebrow">Technology direction</p><h2 className="mt-3 text-2xl">Built with a modern web stack.</h2><div className="mt-6 flex flex-wrap gap-2">{['React','TypeScript','Tailwind CSS','React Router','Firebase (planned)','Gemini API (planned)'].map(x => <span key={x} className="rounded-full border border-[#594631] bg-[#141517] px-4 py-2 text-sm text-[#D8CDBB]">{x}</span>)}</div><p className="mt-5 text-xs leading-6 text-[#8C857B]">This Week 2 frontend is a visual skeleton. Authentication, database storage and live AI generation are planned integrations, not active features in this version.</p></div>
+  </main><Footer /></>
+}
+export default About
